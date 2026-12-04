@@ -1,0 +1,35 @@
+# Questa / ModelSim
+work/
+transcript
+*.wlf
+wlf*
+vsim.dbg
+modelsim.ini
+*.ucdb
+covhtmlreport/
+
+# Synopsys VCS
+csrc/
+simv
+simv.daidir/
+ucli.key
+*.vpd
+*.fsdb
+urgReport/
+*.vdb/
+
+# Vivado / xsim
+xsim.dir/
+*.jou
+*.log
+*.pb
+.Xil/
+
+# Waveforms and misc
+*.vcd
+*.fst
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

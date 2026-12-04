@@ -1,0 +1,10 @@
+# Store text files with LF line endings in the repo, regardless of OS.
+* text=auto eol=lf
+
+*.sv   text eol=lf
+*.svh  text eol=lf
+*.v    text eol=lf
+*.md   text eol=lf
+*.do   text eol=lf
+*.tcl  text eol=lf
+*.sh   text eol=lf
