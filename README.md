@@ -22,7 +22,7 @@ Default configuration: **32-bit data × 16 entries**.
 
 | Version | Milestone | Status |
 |---|---|---|
-| v0.1 | RTL + directed smoke test | in progress |
+| v0.1 | RTL + directed smoke test | done |
 | v0.2 | Class-based SystemVerilog testbench | planned |
 | v0.3 | SVA assertions, functional and code coverage | planned |
 | v0.4 | Fixes driven by coverage and testbench findings | planned |
