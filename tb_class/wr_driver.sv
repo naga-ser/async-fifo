@@ -26,6 +26,15 @@ class wr_driver;
 
   task run();
     fifo_txn t;
+
+    // Line up with the clock before the first drive. Every drive below then
+    // happens right after a clock edge. Without this, a transaction that is
+    // already waiting at start-up gets driven between edges: the clocking
+    // block defers that drive to the NEXT edge, but the handshake loop below
+    // would treat that same edge as "accepted", counting a write the DUT
+    // never saw (the word is lost and the test hangs).
+    @(vif.wr_drv_cb);
+
     forever begin
       // If nothing is queued, block until there is, then line up with the
       // clock again before driving.

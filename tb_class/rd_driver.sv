@@ -22,6 +22,12 @@ class rd_driver;
 
   task run();
     fifo_txn t;
+
+    // Line up with the clock before the first drive (see wr_driver.sv for
+    // why: a drive issued between edges is deferred to the next edge, which
+    // would break the handshake loop's accept check).
+    @(vif.rd_drv_cb);
+
     forever begin
       if (!mbx.try_get(t)) begin
         mbx.get(t);
